@@ -7,3 +7,5 @@ Unzip the TL.Tool.zip file, and you should see the "TL Tool" app. Double-click t
 > If you get an security error, try right-clicking on the app and clicking "Open" to bypass. ![Right-click to open TL Tool](https://raw.githubusercontent.com/TLive/TL-Tool/master/docs/images/tl_tool_right_click_open.png)
 
 Once you open the "TL Tool" app, you should see a screen like this:![TL Tool app home](https://raw.githubusercontent.com/TLive/TL-Tool/master/docs/images/tl_tool_home.png)
+
+[Continue to the TL Tool App Overview](/TLive/TL-Tool/wiki/TL-Tool-Overview)
