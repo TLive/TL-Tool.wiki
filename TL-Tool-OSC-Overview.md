@@ -2,7 +2,7 @@ Make sure the TLive box is connected via USB before opening the TL Tool app. If 
 
 Make sure the platter is charged and set to the "On" position. Connect the radio on the "Settings" menu (see below).
 
-If using the sample Max/MSP patch, you will need to have version `1.0.4' of the *CNMAT Externals* package installed.
+If using [the sample Max/MSP patch](https://github.com/TLive/MaxMSP_Patch/releases), you will need to have version `1.0.4' of the *CNMAT Externals* package installed.
 
 Open the Max/MSP package manager:
 
