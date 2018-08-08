@@ -14,7 +14,7 @@ Search for "CNMAT". Click on "CNMAT Externals":
 Confirm the version is set to `1.0.4`. Click "Install":
 ![Max/MSP install CNMAT Externals](https://github.com/TLive/TL-Tool/raw/master/docs/images/cnmat_install.png)
 
-**Settings**: Additional functions that might be needed:
+**TL Tool Settings Menu**: Additional functions that might be needed:
 > ![Settings screenshot](https://raw.githubusercontent.com/TLive/TL-Tool/master/docs/images/tl_tool_settings.png)
 > * Zero Angle: Used for exercises involving the angle sensor
 > * Connect Radio: If the turntable or platter sensors have been off or disconnected, click this button to connect the turntable to the platter sensors.
