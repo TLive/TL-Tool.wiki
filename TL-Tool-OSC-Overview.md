@@ -4,6 +4,9 @@ Make sure the platter is charged and set to the "On" position. Connect the radio
 
 If using [the sample Max/MSP patch](https://github.com/TLive/MaxMSP_Patch/releases), you will need to have version `1.0.4' of the *CNMAT Externals* package installed.
 
+Download the Max/MSP patch by clicking the "Source Code" download link on [the github release page](https://github.com/TLive/MaxMSP_Patch/releases):
+![Github releases page for sample Max/MSP patch](https://github.com/TLive/TL-Tool/raw/master/docs/images/github_max_release.png)
+
 Open the Max/MSP package manager:
 
 ![Max/MSP File Open Package Manager](https://github.com/TLive/TL-Tool/raw/master/docs/images/file_pm.png)
