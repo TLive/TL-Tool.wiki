@@ -1,4 +1,17 @@
-6. **Settings**: Additional functions that might be needed:
+Make sure the TLive box is connected via USB before opening the TL Tool app. If not, the app will display "Disconnected" at the top. Quit the app, and re-open once the turntable USB cable is connected.
+
+Make sure the platter is charged and set to the "On" position. Connect the radio on the "Settings" menu (see below).
+
+If using the sample Max/MSP patch, you will need to have version `1.0.4' of the *CNMAT Externals* package installed.
+
+Open the Max/MSP package manager:
+
+
+search for "CNMAT". Click on "CNMAT Externals" 
+
+Confirm the version is set to `1.0.4`. Click "Install"
+
+**Settings**: Additional functions that might be needed:
 > ![Settings screenshot](https://raw.githubusercontent.com/TLive/TL-Tool/master/docs/images/tl_tool_settings.png)
 > * Zero Angle: Used for exercises involving the angle sensor
 > * Connect Radio: If the turntable or platter sensors have been off or disconnected, click this button to connect the turntable to the platter sensors.
